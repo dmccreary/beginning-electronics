@@ -1,7 +1,7 @@
 ---
 title: "Virtual Multimeter Breadboard"
 description: "Interactive p5.js MicroSim for virtual multimeter breadboard."
-image: /sims/virtual-multimeter-breadboard/virtual-multimeter-breadboard.png
+image: sims/virtual-multimeter-breadboard/virtual-multimeter-breadboard.png
 og:image: /sims/virtual-multimeter-breadboard/virtual-multimeter-breadboard.png
 twitter:image: /sims/virtual-multimeter-breadboard/virtual-multimeter-breadboard.png
 social:

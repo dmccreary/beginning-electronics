@@ -1,7 +1,7 @@
 ---
 title: "Breadboard Power Supply Comparison"
 description: "Compare a 3×AA pack, a USB wall charger, an MB102 module, and a bench supply — with every specification traced to its source."
-image: /sims/breadboard-power-supply-comparison/breadboard-power-supply-comparison.png
+image: sims/breadboard-power-supply-comparison/breadboard-power-supply-comparison.png
 og:image: /sims/breadboard-power-supply-comparison/breadboard-power-supply-comparison.png
 twitter:image: /sims/breadboard-power-supply-comparison/breadboard-power-supply-comparison.png
 social:

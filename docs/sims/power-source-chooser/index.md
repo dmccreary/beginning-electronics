@@ -1,7 +1,7 @@
 ---
 title: "Power Source Chooser"
 description: "Compare USB, 9 V, AA-pack, and LiPo power sources for beginner electronics projects."
-image: /sims/power-source-chooser/power-sources.png
+image: sims/power-source-chooser/power-sources.png
 og:image: /sims/power-source-chooser/power-sources.png
 twitter:image: /sims/power-source-chooser/power-sources.png
 social:

@@ -4,6 +4,8 @@ description: A hands-on, no-soldering intelligent textbook that teaches electron
 image: img/cover.png
 og:image: img/cover.png
 twitter:image: img/cover.png
+social:
+  cards: false
 hide:
   - toc
 ---

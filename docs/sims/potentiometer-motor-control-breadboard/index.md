@@ -1,7 +1,7 @@
 ---
 title: Potentiometer Motor Control Breadboard
 description: Control a small DC motor with a potentiometer and 2N2222 transistor, and explore flyback diode protection on a breadboard.
-image: /sims/potentiometer-motor-control-breadboard/potentiometer-motor-control-breadboard.png
+image: sims/potentiometer-motor-control-breadboard/potentiometer-motor-control-breadboard.png
 og:image: /sims/potentiometer-motor-control-breadboard/potentiometer-motor-control-breadboard.png
 quality_score: 100
 social:
